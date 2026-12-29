@@ -1,42 +1,44 @@
 # Hi, I'm Aero
 
-I'm a San Diego based developer and IT tech. I build web apps and keep networks and systems running. My main project right now is EYERUS.
+I'm a developer and IT tech in San Diego. I build web apps and keep networks and systems running.
+
+[eyerus.app](https://eyerus.app) · [LinkedIn](https://www.linkedin.com/in/aero-larson-aa9296259)
 
 ## EYERUS
 
-**Watch your town. Or the world.** Live at [eyerus.app](https://eyerus.app)
+**Watch your town. Or the world.** EYERUS puts more than 85,000 public cameras on one live map, along with planes, ships, storms and emergency calls. I design, build and run it.
 
-EYERUS puts over 62,000 public cameras, planes, ships, storms and emergency calls on one live map with 99 layers. Anyone can open the map and look around without an account. I designed it, built it and run it on my own, and in December 2026 I redesigned it after studying 22 similar sites.
+**[Open the live map](https://eyerus.app/map)** (no account needed)
 
-![EYERUS home page](images/eyerus-home.png)
+[![The EYERUS homepage: a live globe with the planes that are up right now](images/eyerus-home.jpg)](https://eyerus.app)
 
-### What it does
-
-- Over 62,000 public cameras on roads, parks and coasts in the US, plus road cameras in Canada, Europe and Asia, many with live video
-- A real Earth view with day, night, city lights and this hour's clouds
-- A live Now feed of fires, crashes, storms and quakes, with the nearest camera's picture when there is one
-- Fly along behind a real airliner, or ride from one live camera to the next
-- Live planes, helicopters, ships, ports, buses and trains
-- Weather radar and warnings, hurricanes, wildfires, earthquakes, smoke and flooding, plus ten famous storms you can replay
-- Live 911 and dispatch calls from 87 sources in 37 states and Toronto, and police and fire radio from over 300 scanner systems
-- Front lines for eight wars, military aircraft, power plants, data centers, undersea cables and over 16,000 satellites
-- Type your town to see what's happening there, or play a daily game guessing where a camera is
-
-![Planes over Los Angeles on the EYERUS flights layer](images/eyerus-flights-layer.png)
+| | |
+|---|---|
+| ![The live map, with cameras, planes and today's warnings](images/eyerus-map.jpg) | ![The flying view, with airways and weather radar](images/eyerus-flying.jpg) |
+| The live map: 109 layers, from traffic cameras to undersea cables | Flying: airways, weather radar and live traffic |
+| ![Saturn and its moons in the solar system view](images/eyerus-saturn.jpg) | ![Public land around San Diego, colored by who owns it](images/eyerus-land-sandiego.jpg) |
+| Zoom out past the planets to the edge of the universe | Who owns the public land around San Diego |
 
 ### How it's built
 
-- **Backend:** Node.js 22 with no outside npm packages, using Node's built in SQLite
-- **Frontend:** plain JavaScript and MapLibre GL, with map layers that only load when you turn them on so the page stays fast
-- **Data:** public feeds from NOAA and the National Weather Service, USGS, NASA, the FAA, state DOTs, OpenStreetMap, CelesTrak and more, each credited on the site
-- **Hosting:** Docker on Railway with DNS through Cloudflare, deployed automatically from the main branch
-- **Payments:** Stripe subscriptions for the Pro plan
-- **Testing and security:** passwords stored as scrypt hashes, no ads or trackers, and every release passes 241 test suites with over 27,000 checks, plus a security suite of 2,234 attack checks
+| | |
+|---|---|
+| **Backend** | Node.js 22 with no npm packages, and Node's built-in SQLite |
+| **Frontend** | Plain JavaScript, MapLibre GL and WebGL. Newer layers only load when you turn them on, so the page stays fast |
+| **Data** | Public feeds from NOAA, USGS, NASA, the FAA, state DOTs, OpenStreetMap and many more, each credited on the site. Late data is labeled, and data that's too old leaves the map |
+| **Testing** | 412 test files, plus a security suite of 2,283 checks |
+| **Payments** | Stripe subscriptions for the Pro plan |
+| **Hosting** | Docker on Railway, DNS on Cloudflare, deployed from the main branch |
 
-### Privacy by design
+**Privacy:** no ads, no trackers, and no email address needed to sign up. EYERUS never reads a plate or a face.
 
-No ads, no trackers and no email address needed. EYERUS never reads a plate or a face, and without an account the map leaves out medical calls and never shows a house number.
+The source is private because it's a running business, but I'm happy to walk you through it.
 
-The source code is private, but I'm happy to walk through how it works.
+## More of my work
 
-[LinkedIn](https://www.linkedin.com/in/aero-larson-aa9296259)
+| | |
+|---|---|
+| [![The Aeroacer homepage](images/aeroacer.jpg)](https://aeroacer.com) | [![The Case Index RT homepage](images/case-index-rt.jpg)](https://www.caseindexrt.com) |
+| **[Aeroacer](https://aeroacer.com)**: the website of an aerospace consulting company. One small Node.js server, with nothing to install and nothing to build. | **[Case Index RT](https://www.caseindexrt.com)**: a web app for looking up San Diego County family law cases. Next.js, React and TypeScript, with Stripe, OpenAI and the Clio API. |
+
+**Code you can read:** [Media Shelf](https://github.com/AeroLarson/MediaShelf), a Java desktop app for tracking books, movies and games.
